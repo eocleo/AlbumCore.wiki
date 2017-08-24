@@ -4,4 +4,4 @@ Welcome to the AlbumCore wiki!
 
 组件实现了：系统相册浏览，获取图片，视频，获取大小，文件名，URL
 
-暂未完善：iCloud相册
+暂未完善：iCloud相册中内容获取，有一些小问题，后续补上
